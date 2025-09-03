@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary  # For connecting to PostgreSQL
+alembic
+python-dotenv   # To manage environment variables
+streamlit
+requests
